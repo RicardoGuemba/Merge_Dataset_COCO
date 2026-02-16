@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "coco-dataset-merger"
+version = "0.1.0"
+description = "Desktop app to merge two COCO datasets (Roboflow) with validation and DETR compatibility"
+authors = ["COCO Merger"]
+readme = "README.md"
+packages = [
+    {include = "app", from = "src"},
+    {include = "ui", from = "src"},
+    {include = "domain", from = "src"},
+    {include = "infra", from = "src"},
+]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+PySide6 = "^6.6"
+Pillow = "^10.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-cov = "^4.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
