@@ -1,6 +1,13 @@
-# COCO Dataset Merger
+# Mesclagem e validação de datasets COCO
 
 App desktop para mesclar dois datasets COCO (exportados do Roboflow em `.zip`), com validação e saída compatível com DETR/Roboflow.
+
+**Primeira experiência.** Selecione dois ZIPs COCO exportados do Roboflow. Escolha como conciliar as categorias, processe os arquivos e confira `report.json` junto ao conjunto exportado.
+
+**Arquivos de referência**
+
+- [pyproject.toml](pyproject.toml)
+- [tests](tests)
 
 ## Recursos
 
